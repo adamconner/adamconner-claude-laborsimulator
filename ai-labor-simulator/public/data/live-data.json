@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T17:46:07.884Z",
+  "lastUpdated": "2026-12-08T17:22:00.050Z",
   "sources": {
     "bls": "failed",
     "fred": "success"
@@ -112,7 +112,7 @@
       "data": [
         {
           "date": "2026-07-01",
-          "value": 121.922
+          "value": 122.317
         },
         {
           "date": "2026-04-01",
@@ -213,11 +213,11 @@
       "data": [
         {
           "date": "2026-07-01",
-          "value": 124.393
+          "value": 123.648
         },
         {
           "date": "2026-04-01",
-          "value": 124.6
+          "value": 124.289
         },
         {
           "date": "2026-01-01",
@@ -712,7 +712,7 @@
   },
   "summary": {
     "real_gdp_growth": 4.3,
-    "productivity_growth": 121.922,
+    "productivity_growth": 122.317,
     "cpi_inflation": 337.476
   }
 }
