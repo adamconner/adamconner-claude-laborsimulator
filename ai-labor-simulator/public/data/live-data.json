@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:34:24.389Z",
+  "lastUpdated": "2026-12-10T21:33:02.439Z",
   "sources": {
     "bls": "failed",
     "fred": "success"
@@ -414,6 +414,10 @@
       "seriesId": "CPIAUCSL",
       "data": [
         {
+          "date": "2026-11-01",
+          "value": 337.196
+        },
+        {
           "date": "2026-10-01",
           "value": 337.476
         },
@@ -500,10 +504,6 @@
         {
           "date": "2024-12-01",
           "value": 317.604
-        },
-        {
-          "date": "2024-11-01",
-          "value": 316.528
         }
       ]
     },
@@ -713,6 +713,6 @@
   "summary": {
     "real_gdp_growth": 4.3,
     "productivity_growth": 122.317,
-    "cpi_inflation": 337.476
+    "cpi_inflation": 337.196
   }
 }
